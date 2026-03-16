@@ -9,7 +9,7 @@ st.set_page_config(page_title="Stock Comparator", layout="wide")
 #Title
 st.title ("Stock Comparator")
 st.header('Enter ticker symbol !')
-st.subheader('This is a modification')
+
 
 #simple dropdown in 4 columns
 
