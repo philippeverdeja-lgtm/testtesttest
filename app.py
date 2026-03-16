@@ -1,3 +1,6 @@
+import streamlit as st
+
+st.title('The title works')
 print("Hello Mike!")
 
 print("Hello again")
