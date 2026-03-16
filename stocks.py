@@ -1,5 +1,5 @@
 
-#import different modules
+#import different modules #neeeewwww neewwww
 import yfinance as yf
 import streamlit as st
 import pandas as pd
